@@ -288,12 +288,14 @@ body {
     -webkit-backdrop-filter: blur(12px);
     opacity: 0;
     visibility: hidden;
+    pointer-events: none;
     transition: opacity 0.22s ease, visibility 0.22s ease;
 }
 
 .media-lightbox.is-open {
     opacity: 1;
     visibility: visible;
+    pointer-events: auto;
 }
 
 .media-lightbox-dialog {

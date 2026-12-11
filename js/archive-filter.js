@@ -93,6 +93,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         unmatchedCards.forEach((card) => {
             card.classList.add('is-hidden');
+            card.classList.remove('is-previewing');
+            const hiddenVideo = card.querySelector('video');
+            if (hiddenVideo) {
+                hiddenVideo.pause();
+                if (hiddenVideo.readyState > 0) {
+                    hiddenVideo.currentTime = 0;
+                }
+            }
         });
 
         if (!animate || prefersReducedMotion) {

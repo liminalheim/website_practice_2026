@@ -229,6 +229,7 @@
     font-weight: 600;
     letter-spacing: 0.08em;
     color: #ffffff;
+    pointer-events: none;
 }
 
 .project-body {

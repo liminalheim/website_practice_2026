@@ -1,0 +1,220 @@
+<!-- so if anyone checking this, i got help with tutorial with FCC(Freecodecamp) on Youtube. Dave Gray is a great teacher. -->
+<!DOCTYPE html> <!-- HTML File format. something like cpp main func-->
+<html lang="en-US">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="liminalheim">
+        <meta name="description" content="Liminal_Heim - 3D Animator &amp; Gameplay Programmer portfolio.">
+        <!-- Open Graph & Social Card Metadata (replace https://example.com/ with your live domain) -->
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Liminal_Heim">
+        <meta property="og:title" content="Liminal_Heim | 3D Animator &amp; Gameplay Programmer">
+        <meta property="og:description" content="Hand-keyframed 3D weapon &amp; character animations, Roblox Luau gameplay systems, and Limit Interactive projects.">
+        <meta property="og:url" content="https://example.com/index.html">
+        <meta property="og:image" content="https://example.com/img/logo_black_background.png">
+        <meta property="og:image:alt" content="Liminal_Heim Portfolio Emblem">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Liminal_Heim | 3D Animator &amp; Gameplay Programmer">
+        <meta name="twitter:description" content="Hand-keyframed 3D weapon &amp; character animations, Roblox Luau gameplay systems, and Limit Interactive projects.">
+        <meta name="twitter:image" content="https://example.com/img/logo_black_background.png">
+        <title>Liminal_Heim Official Portfolio website.</title>
+        <link rel="icon" href="img/logo_black_background.png" type="image/png">
+        <link rel="stylesheet" href="css/base.css" type="text/css">
+        <link rel="stylesheet" href="css/layout.css" type="text/css">
+        <link rel="stylesheet" href="css/archive.css" type="text/css">
+        <link rel="stylesheet" href="css/home.css" type="text/css">
+        <link rel="stylesheet" href="css/assets.css" type="text/css">
+    </head>
+
+    <body>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+    <a class="my-logo-at-top-bar" href="index.html">
+        <img src="img/backg_trans.png" alt="LiminalHeim Logo" class="my-logo">
+        <span class="brand-name">Liminal_Heim</span>
+    </a>
+
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+    </button>
+
+    <ul class="nav-list" id="primaryNav">
+        <li><a href="Works_and_Projects.html">WORKS/PROJECTS</a></li>
+        <li><a href="Assets.html">ASSETS</a></li>
+        <li><a href="About_Limit_Interactive.html">LIMIT INTERACTIVE</a></li>
+
+        <li class="has-dropdown">
+            <button type="button" class="dropdown-trigger" aria-expanded="false">
+                MORE <span class="caret">^</span>
+            </button>
+            <ul class="dropdown-menu">
+                <li><a href="Commision_Request.html">COMMISSIONS</a></li>
+                <li><a href="Cool_peoples.html">COOL PEOPLE</a></li>
+            </ul>
+         </li>
+        </ul>
+    </nav>
+
+    <!-- Hero reel page. video plays. this is cool feature lmao  -->
+        <header class="hero-reel" id="Basic_Introductions">
+            <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="img/backg_trans.png">
+                <source src="videos/background_web_.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="hero-tag">3D ANIMATOR &amp; GAME PLAY PROGRAMMER</p>
+                <h1>Liminal_Heim Web</h1>
+                <!-- <p class="hero-sub">mfs be like never updating the games bruh fuck the project:c</p> -->
+                <div class="hero-actions">
+                    <a href="#My_Recent_Works" class="hero-btn">Recent Works</a>
+                    <a href="About_Limit_Interactive.html" class="hero-btn hero-btn--ghost">Limit Interactive</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-container">
+        <!-- 1. Tools & Selected Works (2 seperated layouts ) -->
+        <section id="About_Overview" class="content-section">
+            <div class="overview-grid">
+                <div class="panel-card">
+                    <h2 class="section-title">Tools &amp; Langs</h2>
+
+                    <div class="stack-group">
+                        <span class="stack-label">Art &amp; Animations</span>
+                        <div class="tag-list">
+                            <span class="tech-tag">Blender</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <span class="stack-label">Programming</span>
+                        <div class="tag-list">
+                            <span class="tech-tag">Luau</span>
+                            <span class="tech-tag">JS</span>
+                            <span class="tech-tag">C / C++</span>
+                        </div>
+                    </div>
+
+                    <div class="stack-group">
+                        <span class="stack-label">Dev Tools</span>
+                        <div class="tag-list">
+                            <span class="tech-tag">Roblox Studio (+Rojo)</span>
+                            <span class="tech-tag">Unreal Engine 5</span>
+                            <span class="tech-tag">Visual Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h2 class="section-title">Selected Works</h2>
+
+                    <div class="credit-item">
+                        <div class="credit-header">
+                            <span class="highlight_yellow">Project Delta</span>
+                            <span class="credit-role">Animator</span>
+                        </div>
+                        <p class="credit-desc">FPS Guns &amp; and some character keyframe animations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. My Recent Works-->
+        <section id="My_Recent_Works" class="content-section">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">My Recent Works</h2>
+                </div>
+                <p class="section-note">All listed animations are <span class="highlight_green">Hand-keyframed in Blender.</span></p>
+            </div>
+
+            <div class="works-grid">
+                <article class="work-card">
+                    <div class="work-media">
+                        <img src="img/fd.png" alt="UE5 Animation Practice" loading="lazy">
+                    </div>
+                    <div class="work-body">
+                        <span class="work-year">2026 (In progress)</span>
+                        <h3 class="work-title">UE5 Animation Practice</h3>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <div class="work-media">
+                        <video src="videos/ak_old_anims.mp4" muted loop playsinline preload="metadata"></video>
+                    </div>
+                    <div class="work-body">
+                        <span class="work-year">2024</span>
+                        <h3 class="work-title">Roblox Animation Practice</h3>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <div class="work-media">
+                        <img src="img/FPS_Framework_Open_Sourced_Image_WIP.png" alt="Game dev Project" loading="lazy">
+                    </div>
+                    <div class="work-body">
+                        <span class="work-year">2027 (Soon)</span>
+                        <h3 class="work-title">Open Sourceed FPS Framework</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Commissions (TODO: Solve lazy load perf)-->
+        <section id="Commission_Request" class="content-section">
+            <div class="commission-box">
+                <div class="commission-info">
+                    <div class="commission-top">
+                        <span class="status-badge status-badge--off">STATUS: OFF</span>
+                    </div>
+                    <h2 class="section-title">Commissions</h2>
+                    <p class="commission-roles">Available for: <strong>Animator, Luau Programmer</strong></p>
+                    <p class="commission-desc">
+                        I don't think I'm quite ready to take commissions yet lol (skill issues) Please check back later.<br>
+                        Before commissioning me (or if my slots are closed), pls take a look at these to see if my style is a good 4 u.
+                    </p>
+                </div>
+
+                <div class="commission-links">
+                    <a href="Works_and_Projects.html?role=code" class="commission-link-card">
+                        <span>Previous Works</span>
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                    <a href="Commision_Request.html" class="commission-link-card">
+                        <span>More about commissions &amp; Info</span>
+                        <span class="arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (2 buttons.) -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; Liminal_Heim</p>
+
+            <div class="footer-socials">
+                <a href="https://youtu.be/E7gxjFrc5cU?si=FniaBFxoNOHBy4Kf" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="YouTube">
+                    <img src="img/Youtube_Icon.png" alt="YouTube">
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.roblox.com/users/8635012367/profile" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="Roblox">
+                    <img src="img/Roblox_Icon.png" alt="Roblox">
+                    <span>Roblox</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/effects.js" defer></script>
+    </body>
+
+</html>

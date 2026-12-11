@@ -1,0 +1,236 @@
+/* ==========================================================================
+   COOL PEOPLE PAGE: Spotlight Mentors & Creator Directory
+   ========================================================================== */
+
+.people-page .section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.people-page .section-title {
+    font-size: 1.85rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+}
+
+.people-page .section-note {
+    font-size: 0.86rem;
+    color: rgba(255, 255, 255, 0.68);
+}
+
+.spotlight-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.spotlight-card {
+    padding: 28px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.spotlight-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 255, 255, 0.36);
+}
+
+.spotlight-card--mentor {
+    border-top: 3px solid rgba(237, 240, 239, 0.685);
+}
+
+.spotlight-card--opportunity {
+    border-top: 3px solid rgb(23, 72, 90);
+}
+
+.spotlight-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.spotlight-badge {
+    padding: 4px 10px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: rgb(51, 197, 141);
+    background-color: rgba(51, 226, 139, 0.14);
+    border: 1px solid rgba(51, 226, 139, 0.35);
+}
+
+.spotlight-badge--gold {
+    color: rgb(231, 184, 53);
+    background-color: rgba(231, 184, 53, 0.14);
+    border-color: rgba(231, 184, 53, 0.35);
+}
+
+.spotlight-role {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.58);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.spotlight-profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.spotlight-avatar {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    background-color: #0d0d0d;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    flex-shrink: 0;
+}
+
+.spotlight-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.spotlight-sub {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.65);
+    margin-top: 2px;
+}
+
+.spotlight-story {
+    font-size: 0.86rem;
+    color: rgba(255, 255, 255, 0.78);
+    line-height: 1.65;
+}
+
+.people-filter-bar {
+    padding: 18px 20px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 24px;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.person-card {
+    padding: 22px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition:
+        opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.22s ease;
+}
+
+.person-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.person-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.person-avatar {
+    width: 46px;
+    height: 46px;
+    object-fit: cover;
+    background-color: #0d0d0d;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    flex-shrink: 0;
+}
+
+.person-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.role-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    background-color: #202020;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.role-tag--anim {
+    color: rgb(51, 197, 141);
+    border-color: rgba(51, 197, 141, 0.35);
+}
+
+.role-tag--code {
+    color: rgb(110, 185, 255);
+    border-color: rgba(110, 185, 255, 0.35);
+}
+
+.role-tag--model {
+    color: rgb(231, 184, 53);
+    border-color: rgba(231, 184, 53, 0.35);
+}
+
+.person-note {
+    font-size: 0.83rem;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.55;
+}
+
+.person-links {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.person-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 11px;
+    background-color: #1e1e1e;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #ececec;
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.person-link:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #0d0d0d;
+}
+
+@media (max-width: 960px) {
+    .spotlight-grid,
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+}

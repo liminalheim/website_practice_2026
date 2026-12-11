@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="liminalheim">
+    <meta name="description" content="Liminal_Heim Assets - Paid &amp; Free">
+    <!-- Open Graph & Social Card Metadata (replace https://example.com/ with your live domain) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Liminal_Heim">
+    <meta property="og:title" content="Assets &amp; Packs | Liminal_Heim">
+    <meta property="og:description" content="Paid and free 3D animation rigs, Blender resources, and Roblox Luau gameplay modules.">
+    <meta property="og:url" content="https://example.com/Assets.html">
+    <meta property="og:image" content="https://example.com/img/logo_black_background.png">
+    <meta property="og:image:alt" content="Liminal_Heim Assets">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Assets &amp; Packs | Liminal_Heim">
+    <meta name="twitter:description" content="Paid and free 3D animation rigs, Blender resources, and Roblox Luau gameplay modules.">
+    <meta name="twitter:image" content="https://example.com/img/logo_black_background.png">
+    <title>Assets | Liminal_Heim</title>
+    <link rel="icon" href="img/logo_black_background.png" type="image/png">
+    <link rel="stylesheet" href="css/base.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+    <link rel="stylesheet" href="css/archive.css" type="text/css">
+    <link rel="stylesheet" href="css/assets.css" type="text/css">
+</head>
+
+<body>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="my-logo-at-top-bar" href="index.html">
+            <img src="img/backg_trans.png" alt="LiminalHeim Logo" class="my-logo">
+            <span class="brand-name">Liminal_Heim</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-list" id="primaryNav">
+            <li><a href="Works_and_Projects.html">WORKS/PROJECTS</a></li>
+            <li><a href="Assets.html">ASSETS</a></li>
+            <li><a href="About_Limit_Interactive.html">LIMIT INTERACTIVE</a></li>
+
+            <li class="has-dropdown">
+                <button type="button" class="dropdown-trigger" aria-expanded="false">
+                    MORE <span class="caret">^</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="Commision_Request.html">COMMISSIONS</a></li>
+                    <li><a href="Cool_peoples.html">COOL PEOPLE</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-container archive-page">
+        <div class="archive-header">
+            <div>
+                <h1 class="page-title">Assets</h1>
+            </div>
+            <p class="quality-notice">
+                <span class="notice-tag">INFO</span>
+                <span>Paid assets link to external stores(liek gumroad lol), free assets include direct download &amp; and setup guides(zip+read.me)</span>
+            </p>
+        </div>
+
+        <!-- Filter bar -->
+        <section class="filter-bar" aria-label="Filter assets">
+            <div class="filter-group">
+                <span class="filter-label">Access Type</span>
+                <div class="filter-buttons" data-asset-filter="type">
+                    <button type="button" class="filter-btn is-active" data-value="all">All</button>
+                    <button type="button" class="filter-btn" data-value="free">Free</button>
+                    <button type="button" class="filter-btn" data-value="paid">Paid</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <span class="filter-label">Platform / Tool</span>
+                <div class="filter-buttons" data-asset-filter="platform">
+                    <button type="button" class="filter-btn is-active" data-value="all">All</button>
+                    <button type="button" class="filter-btn" data-value="roblox">Roblox</button>
+                    <button type="button" class="filter-btn" data-value="ue5">Unreal Engine 5</button>
+                    <button type="button" class="filter-btn" data-value="blender">Blender</button>
+                </div>
+            </div>
+
+            <div class="filter-meta-row">
+                <span id="assetCount" class="project-count">Showing 1 assets</span>
+                <button type="button" id="resetAssetFilters" class="reset-btn">Reset</button>
+            </div>
+        </section>
+
+        <!-- Asset grid card.  btw i think i forgot something here add the back transparency later -->
+        <section aria-label="Asset list">
+            <div class="assets-grid" id="assetsGrid">
+
+                <!-- data-type="paid" to make paid -->
+                <!--
+                <article class="asset-card" data-type="paid" data-platform="blender">
+                    <div class="project-media">
+                        <img src="img/fd.png" alt="FPS Weapon Rig & Anim Pack" loading="lazy">
+                        <span class="asset-badge asset-badge--paid">PAID · $0.69</span>
+                    </div>
+
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Blender</span>
+                            <span class="meta-chip">Store Link</span>
+                        </div>
+                        <h2 class="project-title">Very expensive thing</h2>
+                        <p class="project-desc">
+                            omg wth
+                        </p>
+
+                        <div class="asset-actions">
+                            <a href="https://example-store.com/your-asset" target="_blank" rel="noopener noreferrer" class="asset-btn asset-btn--primary">
+                                Buy on External Store &nearr;
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                -->
+
+                <!-- Free assetes -->
+                <article class="asset-card asset-card--free" data-type="free" data-platform="roblox">
+                    <div class="project-media">
+                        <img src="img/FPS_Framework_Open_Sourced_Image_WIP.png" alt="Open sourced for everyone." loading="lazy">
+                        <!-- <span class="asset-badge asset-badge--free">OPEN SOURCED</span> -->
+                    </div>
+
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Roblox</span>
+                            <span class="meta-chip">Luau / FPS</span>
+                        </div>
+                        <h2 class="project-title">Liminal Gun Kit</h2>
+                        <p class="project-desc">
+                           Coming soon 2027. Open source for everyone.
+                        </p>
+
+                        <div class="asset-actions">
+                            <a href="asset_files/FPS_Framework_WIP.zip" download class="asset-btn asset-btn--primary">
+                                Download ZIP &darr;
+                            </a>
+                            <button type="button" class="asset-btn asset-btn--secondary tutorial-toggle" aria-expanded="false">
+                                Tutorial &amp; Guide ▾
+                            </button>
+                        </div>
+
+                        <!-- Drawer for tutorial lol -->
+                        <div class="tutorial-panel" hidden>
+                            <div class="tutorial-video-wrap">
+                                <video src="videos/ak_old_anims.mp4" controls preload="metadata"></video>
+                            </div>
+                            <div class="tutorial-guide">
+                                <h3>How to Set Up</h3>
+                                <ol>
+                                    <!-- <li>Extract the ZIP and place the module inside <code>ReplicatedStorage</code>.</li> -->
+                                    <li>yeah im fr working on open sourced fps framework, but it isnt finished yet. so check back later.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; Liminal_Heim</p>
+            <div class="footer-socials">
+                <a href="https://youtu.be/AuKR2fQbMBk" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="YouTube">
+                    <img src="img/Youtube_Icon.png" alt="YouTube">
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.roblox.com/users/8635012367/profile" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="Roblox">
+                    <img src="img/Roblox_Icon.png" alt="Roblox">
+                    <span>Roblox</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/effects.js" defer></script>
+    <script src="js/assets.js" defer></script>
+</body>
+
+</html>

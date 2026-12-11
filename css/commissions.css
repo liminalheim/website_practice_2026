@@ -1,0 +1,336 @@
+/* ==========================================================================
+   COMMISSIONS PAGE: Status, Basic Info, Scope, Workflow & Payment Terms
+   ========================================================================== */
+
+.commission-page .section-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.commission-page .section-title {
+    font-size: 1.85rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+}
+
+.commission-page .section-note {
+    font-size: 0.84rem;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.commission-hero {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 28px;
+    padding: 36px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.status-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.status-row .section-eyebrow {
+    margin-bottom: 0;
+}
+
+.status-pill {
+    padding: 4px 10px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    border: 1px solid transparent;
+}
+
+.status-pill--closed {
+    color: rgb(235, 95, 95);
+    background-color: rgba(197, 59, 59, 0.16);
+    border-color: rgba(197, 59, 59, 0.42);
+}
+
+.status-pill--open {
+    color: rgb(51, 197, 141);
+    background-color: rgba(51, 226, 139, 0.16);
+    border-color: rgba(51, 197, 141, 0.42);
+}
+
+.commission-lead {
+    margin-top: 14px;
+    font-size: 0.92rem;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.7;
+    max-width: 58ch;
+}
+
+.profile-summary-card {
+    padding: 24px;
+    background-color: #1c1c1c;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.card-heading {
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.info-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.82rem;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.info-key {
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: 500;
+}
+
+.info-val {
+    color: #f0f0f0;
+    font-weight: 600;
+    text-align: right;
+}
+
+.contact-box {
+    padding: 12px 14px;
+    background-color: #141414;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 6px;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.contact-row code {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.copy-btn {
+    padding: 5px 11px;
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    color: #0d0d0d;
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.copy-btn:hover {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+.scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.scope-card {
+    padding: 28px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.scope-card--do {
+    border-top: 3px solid rgb(51, 197, 141);
+}
+
+.scope-card--dont {
+    border-top: 3px solid rgb(235, 95, 95);
+}
+
+.scope-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.scope-header h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.scope-badge {
+    padding: 3px 8px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.scope-badge--do {
+    color: rgb(51, 197, 141);
+    background-color: rgba(51, 226, 139, 0.15);
+}
+
+.scope-badge--dont {
+    color: rgb(235, 95, 95);
+    background-color: rgba(197, 59, 59, 0.15);
+}
+
+.scope-list {
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.55;
+}
+
+.workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step-card {
+    padding: 24px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.step-num {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: rgb(231, 184, 53);
+}
+
+.step-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.step-card p {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+}
+
+.payment-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.payment-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.pay-card {
+    padding: 24px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pay-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    background-color: #222222;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.75);
+    margin-bottom: 10px;
+}
+
+.pay-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.pay-card p {
+    font-size: 0.83rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.55;
+}
+
+.terms-box {
+    padding: 28px;
+    background-color: #161616;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.terms-box h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.terms-list {
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 0.84rem;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.6;
+}
+
+.terms-list strong {
+    color: #ffffff;
+}
+
+@media (max-width: 960px) {
+    .commission-hero,
+    .scope-grid,
+    .workflow-grid,
+    .payment-methods-grid {
+        grid-template-columns: 1fr;
+    }
+}

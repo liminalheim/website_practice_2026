@@ -1,0 +1,258 @@
+<!DOCTYPE html> <!-- HTML File format. something like cpp main func-->
+<html lang="en-US">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="liminalheim">
+        <meta name="description" content="about portfolios">
+        <!-- Open Graph & Social Card Metadata (replace https://example.com/ soon) -->
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Liminal_Heim">
+        <meta property="og:title" content="Works &amp; Projects | Liminal_Heim">
+        <meta property="og:description" content="Archive of 3D animation reels, Blender-to-UE5 studies, and Roblox Luau gameplay systems.">
+        <meta property="og:url" content="https://example.com/Works_and_Projects.html">
+        <meta property="og:image" content="https://example.com/img/logo_black_background.png">
+        <meta property="og:image:alt" content="Liminal_Heim Works &amp; Projects">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Works &amp; Projects | Liminal_Heim">
+        <meta name="twitter:description" content="Archive of 3D animation reels, Blender-to-UE5 studies, and Roblox Luau gameplay systems.">
+        <meta name="twitter:image" content="https://example.com/img/logo_black_background.png">
+        <title>Works &amp; Projects | Liminal_Heim</title>
+        <link rel="icon" href="img/logo_black_background.png" type="image/png">
+        <link rel="stylesheet" href="css/base.css" type="text/css">
+        <link rel="stylesheet" href="css/layout.css" type="text/css">
+        <link rel="stylesheet" href="css/archive.css" type="text/css">
+    </head>
+    
+    
+    <body>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+    <a class="my-logo-at-top-bar" href="index.html">
+        <img src="img/backg_trans.png" alt="LiminalHeim Logo" class="my-logo">
+        <span class="brand-name">Liminal_Heim</span>
+    </a>
+
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+    </button>
+
+    <ul class="nav-list" id="primaryNav">
+        <li><a href="Works_and_Projects.html">WORKS/PROJECTS</a></li>
+        <li><a href="Assets.html">ASSETS</a></li>
+        <li><a href="About_Limit_Interactive.html">LIMIT INTERACTIVE</a></li>
+
+        <li class="has-dropdown">
+            <button type="button" class="dropdown-trigger" aria-expanded="false">
+                MORE <span class="caret">^</span>
+            </button>
+            <ul class="dropdown-menu">
+                <li><a href="Commision_Request.html">COMMISSIONS</a></li>
+                <li><a href="Cool_peoples.html">COOL PEOPLE</a></li>
+            </ul>
+         </li>
+        </ul>
+    </nav>
+
+    <main class="main-container archive-page">
+        <div class="archive-header">
+            <div>
+                <h1 class="page-title">Works &amp; Projects</h1>
+            </div>
+            <p class="quality-notice">
+                <span class="notice-tag">NOTIFY</span>
+                <span>YouTube provides better quality for high-bitrate showcase videos yes</span>
+            </p>
+        </div>
+
+        <!-- Filter controlbar -->
+        <section class="filter-bar" aria-label="Filter projects">
+            <div class="filter-group">
+                <span class="filter-label">Platform / Tool</span>
+                <div class="filter-buttons" data-filter-type="platform">
+                    <button type="button" class="filter-btn is-active" data-value="all">All</button>
+                    <button type="button" class="filter-btn" data-value="roblox">Roblox</button>
+                    <button type="button" class="filter-btn" data-value="ue5">Unreal Engine 5</button>
+                    <button type="button" class="filter-btn" data-value="blender">Blender</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <span class="filter-label">Discipline</span>
+                <div class="filter-buttons" data-filter-type="role">
+                    <button type="button" class="filter-btn is-active" data-value="all">All</button>
+                    <button type="button" class="filter-btn" data-value="animation">3D Animation</button>
+                    <button type="button" class="filter-btn" data-value="code">Gameplay Code</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <span class="filter-label">Workflow</span>
+                <div class="filter-buttons" data-filter-type="workflow">
+                    <button type="button" class="filter-btn is-active" data-value="all">All</button>
+                    <button type="button" class="filter-btn" data-value="AIFree">AI-Free</button>
+                    <button type="button" class="filter-btn" data-value="AIAssisted">AI-Assisted</button>
+                </div>
+            </div>
+
+            <div class="filter-meta-row">
+                <div class="filter-group">
+                    <label for="yearFilter" class="filter-label">Year</label>
+                    <select id="yearFilter" class="year-select">
+                        <option value="all">All Years</option>
+                        <option value="2026">2026</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                    </select>
+                </div>
+
+                <div class="filter-right-actions">
+                    <span id="projectCount" class="project-count">Showing 3 works</span>
+                    <button type="button" id="resetFilters" class="reset-btn">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- work grid card -->
+        <section aria-label="Filtered projects">
+            <div class="projects-grid" id="projectsGrid">
+
+                
+                <article class="project-card" data-platform="blender" data-role="animation" data-year="2023" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/mp5_old_anim.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2023</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Blender</span>
+                            <span class="meta-chip">3D Animation</span>
+                        </div>
+                        <h2 class="project-title">MP5 Animation Practice</h2>
+                        <p class="project-desc">Hand-keyframed weapon &amp; viewmodel motion study</p>
+                        <div class="project-footer">
+                            <!-- <span class="project-sub">Blender</span> -->
+                            <a href="https://youtu.be/gsHk7_sintQ?si=YBmUSPv3t-qxYE8j" target="_blank" rel="noopener noreferrer" class="project-link">Watch on YouTube &nearr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-platform="blender" data-role="animation" data-year="2021" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/A545_Anim_old.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2021</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Blender</span>
+                            <span class="meta-chip">3D Animation</span>
+                        </div>
+                        <h2 class="project-title">A545 Animation Practice</h2>
+                        <p class="project-desc">Hand-keyframed weapon &amp; viewmodel motion study</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-platform="roblox blender" data-role="animation" data-year="2022" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/PRJ_Delta_M4.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2022</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Roblox</span>
+                            <span class="meta-chip">3D Animation</span>
+                        </div>
+                        <h2 class="project-title">M4 Animations</h2>
+                        <p class="project-desc">M4 animations I animated for Project Delta. It was an honor to animate such an iconic weapon used in the game</p>
+                    </div>
+                </article>
+                
+                <article class="project-card" data-platform="roblox blender" data-role="animation" data-year="2024" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/ak_old_anims.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2024</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Roblox</span>
+                            <span class="meta-chip">3D Animation</span>
+                        </div>
+                        <h2 class="project-title">AKM Animation Practice (HH2)</h2>
+                        <p class="project-desc">Scrapped AKM Animation Set for Roblox game 'Hollow Heavns'.</p>
+                        <div class="project-footer">
+                            <a href="https://www.youtube.com/watch?v=FnceA2oY_X0" target="_blank" rel="noopener noreferrer" class="project-link">Watch on YouTube &nearr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-platform="roblox blender" data-role="animation" data-year="2022" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/PRJ_DELTA_MAKAROV.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2022</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Roblox</span>
+                            <span class="meta-chip">3D Animation</span>
+                        </div>
+                        <h2 class="project-title">Makarov Animations</h2>
+                        <p class="project-desc">Animated Makarov pistol animations for Project Delta, including two empty reload variations. Now adapted as generic pistol animations used across other pistols in Project Delta</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-platform="roblox" data-role="code" data-year="2024" data-workflow="AIFree">
+                    <div class="project-media">
+                        <video src="videos/old_fps_framework.mp4" muted loop playsinline preload="metadata"></video>
+                        <span class="project-year-badge">2024</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="meta-chip">Roblox</span>
+                            <span class="meta-chip">Gameplay Code</span>
+                        </div>
+                        <h2 class="project-title">FPS Framework System</h2>
+                        <p class="project-desc">I paused this after April 2024 to focus on life lol. While I built the core architecture and base code myself, I received advice and code polish support from a programmer on my dev team member</p>
+                        <!--  <div class="project-footer">
+                            <a href="Assets.html" class="project-link">Details &rarr;</a>
+                        </div> -->
+                    </div>
+                </article>
+            </div>
+
+            <!-- if not file matched then, -->
+            <div id="emptyState" class="empty-state" hidden>
+                <p>No projects match the selected filters.</p>
+                <button type="button" id="emptyResetBtn" class="reset-btn">Show All Works</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- website footer -->
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; Liminal_Heim</p>
+            <div class="footer-socials">
+                <a href="https://youtu.be/AuKR2fQbMBk" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="YouTube">
+                    <img src="img/Youtube_Icon.png" alt="YouTube">
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.roblox.com/users/8635012367/profile" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="Roblox">
+                    <img src="img/Roblox_Icon.png" alt="Roblox">
+                    <span>Roblox</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/effects.js" defer></script>
+    <script src="js/archive-filter.js" defer></script>
+    </body>
+
+</html>

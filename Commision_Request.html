@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="liminalheim">
+    <meta name="description" content="Liminal_Heim Commission Information, Workflow &amp; Terms">
+    <!-- Open Graph & Social Card Metadata (replace https://example.com/ with your live domain) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Liminal_Heim">
+    <meta property="og:title" content="Commissions &amp; Terms | Liminal_Heim">
+    <meta property="og:description" content="Commission status, scope of work, production workflow, and payment terms for 3D animation and Luau scripting.">
+    <meta property="og:url" content="https://example.com/Commision_Request.html">
+    <meta property="og:image" content="https://example.com/img/logo_black_background.png">
+    <meta property="og:image:alt" content="Liminal_Heim Commissions">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Commissions &amp; Terms | Liminal_Heim">
+    <meta name="twitter:description" content="Commission status, scope of work, production workflow, and payment terms for 3D animation and Luau scripting.">
+    <meta name="twitter:image" content="https://example.com/img/logo_black_background.png">
+    <title>Commissions | Liminal_Heim</title>
+    <link rel="icon" href="img/logo_black_background.png" type="image/png">
+    <link rel="stylesheet" href="css/base.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+    <link rel="stylesheet" href="css/archive.css" type="text/css">
+    <link rel="stylesheet" href="css/commissions.css" type="text/css">
+</head>
+
+<body>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="my-logo-at-top-bar" href="index.html">
+            <img src="img/backg_trans.png" alt="LiminalHeim Logo" class="my-logo">
+            <span class="brand-name">Liminal_Heim</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-list" id="primaryNav">
+            <li><a href="Works_and_Projects.html">WORKS/PROJECTS</a></li>
+            <li><a href="Assets.html">ASSETS</a></li>
+            <li><a href="About_Limit_Interactive.html">LIMIT INTERACTIVE</a></li>
+
+            <li class="has-dropdown">
+                <button type="button" class="dropdown-trigger" aria-expanded="false">
+                    MORE <span class="caret">^</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="Commision_Request.html">COMMISSIONS</a></li>
+                    <li><a href="Cool_peoples.html">COOL PEOPLE</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-container commission-page">
+        <!-- 1. header and comm status -->
+        <section class="commission-hero" aria-label="Commission Status">
+            <div class="commission-hero-main">
+                <div class="status-row">
+                    <span class="status-pill status-pill--closed">STATUS: OFF</span>
+                </div>
+                <h1 class="page-title">Commissions</h1>
+                <p class="commission-lead">
+                  u can check how do i take comms here
+                </p>
+            </div>
+
+            <!-- Basic Informations  -->
+            <aside class="profile-summary-card" aria-label="Creator Information">
+                <h2 class="card-heading">Basic Info &amp; Contact</h2>
+                <ul class="info-list">
+                    <li>
+                        <span class="info-key">Roles</span>
+                        <span class="info-val">3D Animator · Gameplay Programmer</span>
+                    </li>
+                    <li>
+                        <span class="info-key">Tools</span>
+                        <span class="info-val">Blender, Roblox Studio (+Rojo), UE5, VisStd</span>
+                    </li>
+                    <li>
+                        <span class="info-key">Is Adult</span>
+                        <span class="info-val">Yes</span>
+                    </li>
+                    <li>
+                        <span class="info-key">Languages</span>
+                        <span class="info-val">English</span>
+                    </li>
+                </ul>
+
+                <div class="contact-box">
+                    <span class="contact-label">DISCORD HANDLE</span>
+                    <div class="contact-row">
+                        <code id="discordHandle">liminalheim</code>
+                        <button type="button" id="copyDiscordBtn" class="copy-btn">Copy</button>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 2. (Will Do) vs (Won't Do) -->
+        <section aria-label="Scope of Work">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">What I Will &amp; Won't Do</h2>
+                </div>
+            </div>
+
+            <div class="scope-grid">
+                <article class="scope-card scope-card--do">
+                    <div class="scope-header">
+                        <h3>Available</h3>
+                    </div>
+                    <ul class="scope-list">
+                        <li>First-person (VM) &amp; third-person weapon animations keyframed in blender</li>
+                        <li>Roblox gameplay systems &amp; weapon/combat mechanics scripted in Luau</li>
+                        <li>Character locomotion, combat actions, and interaction keyframe animations in Blender</li>
+                    </ul>
+                </article>
+
+                <article class="scope-card scope-card--dont">
+                    <div class="scope-header">
+                        <h3>Unavailable</h3>
+                    </div>
+                    <ul class="scope-list">
+                        <li>Full game development from scratch as a solo developer</li>
+                        <li>3D weapon/character modeling, UV unwrapping, or PBR texturing</li>
+                        <li>Hate-related content</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. Workflow tell -->
+        <section aria-label="Workflow">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">How I handle commissions</h2>
+                </div>
+            </div>
+
+            <div class="workflow-grid">
+                <article class="step-card">
+                    <span class="step-num">01</span>
+                    <h3>Brief</h3>
+                    <p>Send over your rig, or asset files if needed, and deadline. so I can check the feasibility. Feel free to share reference videos too(anything is ok, e.g. FPS Anim reel or Game vids) it really helps me nail the exact vibe you're looking for</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-num">02</span>
+                    <h3>Down Payment</h3>
+                    <p>If ur project has some requirements I can customize the setup or keyframe(like magazine, fire selectors especially) and even set up temporary 3D models tailored to your needs.</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-num">03</span>
+                    <h3>Sharing Progresses</h3>
+                    <p>I'll share regular progress previews (blocking &amp; spline passes) so we can tweak timing and make small adjustments early on.</p>
+                </article>
+
+                <article class="step-card">
+                    <span class="step-num">04</span>
+                    <h3>Final Delivery</h3>
+                    <p>Once you're satisfied with the final preview and the balance is settled, I'll send over all the source and export files ready for use.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- (Payment Methods & Terms) -->
+        <section aria-label="Payment Methods and Terms">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Payment Methods &amp; Terms</h2>
+                </div>
+            </div>
+
+            <div class="payment-layout">
+                <div class="payment-methods-grid">
+                    <article class="pay-card">
+                        <span class="pay-tag">GLOBAL &amp; COMMON</span>
+                        <h3>PayPal (USD)</h3>
+                        <p>Via Invoice or Goods &amp; Services (so i can buy a food to live)</p>
+                    </article>
+
+                    <article class="pay-card">
+                        <span class="pay-tag">ROBLOX</span>
+                        <h3>Robux (Group Funds / Gamepass)</h3>
+                        <p>Please keep in mind that the 30% Roblox marketplace tax is covered on your end (i dont want pay taxes...)</p>
+                    </article>
+                
+                </div>
+
+                <div class="terms-box">
+                    <h3>A Few Things to Keep in Mind</h3>
+                    <ul class="terms-list">
+                        <li><strong>Payment Options:</strong> You're welcome to pay in full once the work is done, or we can split it into an upfront deposit and final payment if you prefer (e.g., 50% upfront and 50% before final delivery)</li>
+                        <li><strong>Revisions &amp; Updates:</strong> Once I dive into your commission, I'll send over progress updates every 1–3 days so we can make sure everything matches your vision :D</li>
+                        <li><strong>Refunds:</strong> If plans change before I start working, a full refund is no problem at all. Once production is underway, however, payments become non-refundable.</li>
+                        <li><strong>Portfolio Rights:</strong> Unless we agree on an NDA beforehand, I'd love to showcase the finished piece in my portfolio or demo reel!</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; Liminal_Heim</p>
+            <div class="footer-socials">
+                <a href="https://youtu.be/AuKR2fQbMBk" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="YouTube">
+                    <img src="img/Youtube_Icon.png" alt="YouTube">
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.roblox.com/users/8635012367/profile" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="Roblox">
+                    <img src="img/Roblox_Icon.png" alt="Roblox">
+                    <span>Roblox</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/effects.js" defer></script>
+    <script src="js/commissions.js" defer></script>
+
+</body>
+
+</html>

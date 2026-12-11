@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="liminalheim">
+    <meta name="description" content="Cool People - Mentors, Collaborators &amp; Creators around Liminal_Heim">
+    <!-- Open Graph & Social Card Metadata (replace https://example.com/ with your live domain) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Liminal_Heim">
+    <meta property="og:title" content="Cool People | Liminal_Heim">
+    <meta property="og:description" content="Mentors, collaborators, 3D animators, coders, and 3D modelers around Liminal_Heim.">
+    <meta property="og:url" content="https://example.com/Cool_peoples.html">
+    <meta property="og:image" content="https://example.com/img/logo_black_background.png">
+    <meta property="og:image:alt" content="Liminal_Heim Collaborators">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cool People | Liminal_Heim">
+    <meta name="twitter:description" content="Mentors, collaborators, 3D animators, coders, and 3D modelers around Liminal_Heim.">
+    <meta name="twitter:image" content="https://example.com/img/logo_black_background.png">
+    <title>Cool People | Liminal_Heim</title>
+    <link rel="icon" href="img/logo_black_background.png" type="image/png">
+    <link rel="stylesheet" href="css/base.css" type="text/css">
+    <link rel="stylesheet" href="css/layout.css" type="text/css">
+    <link rel="stylesheet" href="css/archive.css" type="text/css">
+    <link rel="stylesheet" href="css/people.css" type="text/css">
+</head>
+
+<body>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+        <a class="my-logo-at-top-bar" href="index.html">
+            <img src="img/backg_trans.png" alt="LiminalHeim Logo" class="my-logo">
+            <span class="brand-name">Liminal_Heim</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-list" id="primaryNav">
+            <li><a href="Works_and_Projects.html">WORKS/PROJECTS</a></li>
+            <li><a href="Assets.html">ASSETS</a></li>
+            <li><a href="About_Limit_Interactive.html">LIMIT INTERACTIVE</a></li>
+
+            <li class="has-dropdown">
+                <button type="button" class="dropdown-trigger" aria-expanded="false">
+                    MORE <span class="caret">^</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a href="Commision_Request.html">COMMISSIONS</a></li>
+                    <li><a href="Cool_peoples.html">COOL PEOPLE</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="main-container people-page">
+        <div class="archive-header">
+            <div>
+                <h1 class="page-title">Cool People</h1>
+            </div>
+        </div>
+
+        <!-- 1. (kariyuu & Solter) Spotlight -->
+        <section aria-label="Key Mentors and Milestones">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">Honorable mention</h2>
+                </div>
+            </div>
+
+            <div class="spotlight-grid">
+                <!-- kariyuu -->
+                <article class="spotlight-card spotlight-card--mentor">
+                    <div class="spotlight-top">
+                        <span class="spotlight-badge">BLENDER ANIMATION MENTOR</span>
+                        <span class="spotlight-role">3D Animator</span>
+                    </div>
+
+                    <div class="spotlight-profile">
+                        <img src="img/kari_pfp_x.jpg" alt="kariyuu avatar" class="spotlight-avatar">
+                        <div>
+                            <h3 class="spotlight-name">kariyuu</h3>
+                            <p class="spotlight-sub">Taught me Blender animation fundamentals &amp; workflow</p>
+                        </div>
+                    </div>
+
+                    <div class="person-links">
+                        <a href="https://x.com/karivulse" target="_blank" rel="noopener noreferrer" class="person-link">X(Twitter) &nearr;</a>
+                    </div>
+                </article>
+
+                <!-- Solter -->
+                <article class="spotlight-card spotlight-card--opportunity">
+                    <div class="spotlight-top">
+                        <span class="spotlight-badge spotlight-badge--gold">PROJECT DELTA</span>
+                        <span class="spotlight-role">Game Owner</span>
+                    </div>
+
+                    <div class="spotlight-profile">
+                        <img src="img/solter_pfp_yt.jpg" alt="Solter avatar" class="spotlight-avatar">
+                        <div>
+                            <h3 class="spotlight-name">Solter</h3>
+                            <p class="spotlight-sub">Gave me my first opportunity on a large-scale project (Project Delta)</p>
+                        </div>
+                    </div>
+
+                    <div class="person-links">
+                        <a href="https://discord.gg/eWZkJ2s7XS" target="_blank" rel="noopener noreferrer" class="person-link">Discord &nearr;</a>
+                        <a href="https://www.youtube.com/@soltergames" target="_blank" rel="noopener noreferrer" class="person-link">Youtube &nearr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. Peoples (Animators / Coders / 3D Modelers) -->
+        <section aria-label="Fellow Creators">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title"></h2>
+                </div>
+                <span id="peopleCount" class="project-count">Showing 6 people</span>
+            </div>
+
+            <div class="people-filter-bar">
+                <div class="filter-buttons" id="peopleFilterButtons">
+                    <button type="button" class="filter-btn is-active" data-role="all">All</button>
+                    <button type="button" class="filter-btn" data-role="animator">Animators</button>
+                    <button type="button" class="filter-btn" data-role="coder">Coders</button>
+                    <button type="button" class="filter-btn" data-role="modeler">3D Modelers</button>
+                </div>
+            </div>
+
+            <div class="people-grid" id="peopleGrid">
+                <article class="person-card" data-role="animator">
+                    <div class="person-header">
+                        <img src="img/pfp.png" alt="Animator Name 1" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Every RepMarch subscribers</h3>
+                            <span class="role-tag role-tag--anim">3D Animator</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Tysm to all 1.1K subscribers from my previous channel(RepMarch), and viewers :D
+
+                    </p>
+                    <div class="person-links">
+                        <!-- <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a> -->
+                        <!-- <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="person-link">YouTube &nearr;</a> -->
+                    </div>
+                </article>
+
+                <!-- <article class="person-card" data-role="animator">
+                    <div class="person-header">
+                        <img src="img/fd.png" alt="Animator Name 2" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Animator Name 02</h3>
+                            <span class="role-tag role-tag--anim">3D Animator</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Sharp eye for impact, weight, and combat choreography.
+                    </p>
+                    <div class="person-links">
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a>
+                    </div>
+                </article>
+
+                Coder Example
+                <article class="person-card" data-role="coder">
+                    <div class="person-header">
+                        <img src="img/fd.png" alt="Coder Name 1" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Coder Name 01</h3>
+                            <span class="role-tag role-tag--code">Gameplay Programmer</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Reliable programmer who brings gameplay mechanics, systems, and smooth client-server sync to life.
+                    </p>
+                    <div class="person-links">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="person-link">GitHub &nearr;</a>
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a>
+                    </div>
+                </article>
+
+                <article class="person-card" data-role="coder">
+                    <div class="person-header">
+                        <img src="img/fd.png" alt="Coder Name 2" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Coder Name 02</h3>
+                            <span class="role-tag role-tag--code">Systems / Tools Coder</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Great collaborator on technical architecture, tooling, and simulation logic.
+                    </p>
+                    <div class="person-links">
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a>
+                    </div>
+                </article>
+
+                <!-- <article class="person-card" data-role="modeler">
+                    <div class="person-header">
+                        <img src="img/fd.png" alt="Modeler Name 1" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Modeler Name 01</h3>
+                            <span class="role-tag role-tag--model">3D Modeler</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Key 3D modeler delivering clean topology, weapons, and props ready for rigging and animation.
+                    </p>
+                    <div class="person-links">
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a>
+                    </div>
+                </article> -->
+
+                <!-- <article class="person-card" data-role="modeler">
+                    <div class="person-header">
+                        <img src="img/fd.png" alt="Modeler Name 2" class="person-avatar">
+                        <div>
+                            <h3 class="person-name">Modeler Name 02</h3>
+                            <span class="role-tag role-tag--model">3D Modeler</span>
+                        </div>
+                    </div>
+                    <p class="person-note">
+                        Trusted modeling collaborator with strong attention to silhouette and detail.
+                    </p>
+                    <div class="person-links">
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="person-link">X &nearr;</a>
+                    </div>
+                </article> -->
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">&copy; Liminal_Heim</p>
+            <div class="footer-socials">
+                <a href="https://youtu.be/AuKR2fQbMBk" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="YouTube">
+                    <img src="img/Youtube_Icon.png" alt="YouTube">
+                    <span>YouTube</span>
+                </a>
+                <a href="https://www.roblox.com/users/8635012367/profile" target="_blank" rel="noopener noreferrer" class="image-link-btn" aria-label="Roblox">
+                    <img src="img/Roblox_Icon.png" alt="Roblox">
+                    <span>Roblox</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/effects.js" defer></script>
+    <script src="js/people.js" defer></script>
+
+</body>
+
+</html>
